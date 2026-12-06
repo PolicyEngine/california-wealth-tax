@@ -14,8 +14,8 @@ Jared Kaplan,30182566000.0,0,False,True,False,,jared-kaplan,California,Pacifica,
 Jack Clark,30172632000.0,0,False,True,False,,jack-clark,California,San Francisco,,United States
 Dario Amodei,29966752000.0,0,False,True,False,,dario-amodei,California,San Francisco,,United States
 Robert Pera,29624850000.0,21550000.0,False,True,False,,robert-pera,California,San Jose,,United States
-John Tu,26397213000.0,7250000.0,False,True,False,,john-tu,California,Rolling Hills,,United States
-David Sun,26376735000.0,0,False,True,False,,david-sun,California,Irvine,,United States
+John Tu,25669017000.0,7250000.0,False,True,False,,john-tu,California,Rolling Hills,,United States
+David Sun,25648539000.0,0,False,True,False,,david-sun,California,Irvine,,United States
 Greg Brockman,25486000000.0,0,False,True,False,,greg-brockman,California,San Francisco,,United States
 Brett Adcock,23377372000.0,0,False,True,False,,brett-adcock,California,Palo Alto,,United States
 Henry Nicholas III,20432492000.0,19777777.0,False,True,False,,henry-nicholas-iii,California,Newport Coast,,United States
@@ -52,7 +52,7 @@ Chris Larsen,8439744000.000001,13500000.0,False,True,False,,chris-larsen,Califor
 Steven Spielberg,7921900000.0,250000000.0,True,False,False,pre_snapshot,steven-spielberg,New York,New York,,United States
 Marc Benioff,7897089000.0,18000000.0,False,True,False,,marc-benioff,California,San Francisco,,United States
 Ali Ghodsi,7585000000.0,0,False,True,False,,ali-ghodsi,California,San Francisco,,United States
-Edward Roski Jr,7483844000.0,8107000.0,False,True,False,,edward-roski-jr,California,Los Angeles,,United States
+Edward Roski Jr,7507213000.0,8107000.0,False,True,False,,edward-roski-jr,California,Los Angeles,,United States
 Neal Blue & family,7140942000.0,0,False,True,False,,neal-blue,California,San Diego,,United States
 Jack Dorsey,7135499000.0,31900000.0,False,True,False,,jack-dorsey,California,San Francisco,,United States
 Rick Caruso,7081651000.0,86500000.0,False,True,False,,rick-caruso,California,Los Angeles,,United States
@@ -65,14 +65,14 @@ Bret Taylor,6600000000.0,0,False,True,False,,bret-taylor,California,San Francisc
 Clay Bavor,6600000000.0,0,False,True,False,,clay-bavor,California,San Francisco,,United States
 Jean (Gigi) Pritzker,6532888000.0,0,False,True,False,,jean-gigi-pritzker,California,Los Angeles,,United States
 Tench Coxe,6176001000.0,8683775.0,False,True,False,,tench-coxe,California,Palo Alto,,United States
-Archie Aldis Emmerson,6087061000.0,4101800.0,False,True,False,,archie-aldis-emmerson,California,Redding,,United States
+Archie Aldis Emmerson,6090954000.0,4101800.0,False,True,False,,archie-aldis-emmerson,California,Redding,,United States
 Palmer Luckey,5929893000.0,12500000.0,False,True,False,,palmer-luckey,California,Newport Beach,,United States
 Rupert Johnson Jr,5917965000.0,0,False,True,False,,rupert-johnson-jr,California,Burlingame,,United States
 Romesh T. Wadhwani,5867000000.0,13169940.0,False,True,False,,romesh-t-wadhwani,California,Palo Alto,,United States
 Gordon Getty & family,5754914000.0,29608760.0,False,True,False,,gordon-getty,California,San Francisco,,United States
 George Lucas,5685454000.0,123000000.0,False,True,False,,george-lucas,California,San Anselmo,,United States
 Walden Yan,5600000000.0,0,False,True,False,,walden-yan,California,San Francisco,,United States
-Rocco Basilico,5459119000.0,0,False,True,False,,rocco-basilico-1,California,Los Angeles,,Italy
+Rocco Basilico,5467998000.0,0,False,True,False,,rocco-basilico-1,California,Los Angeles,,Italy
 Eric Yuan & family,5432599000.0,0,False,True,False,,eric-yuan,California,Santa Clara,,United States
 Cai Haoyu,5400000000.0,0,False,True,False,,cai-haoyu,California,Mount View,,China
 Lynda Resnick,5393500000.0,17115689.0,False,True,False,,lynda-resnick,California,Beverly Hills,,United States
@@ -80,7 +80,7 @@ Stewart Resnick,5393500000.0,17115689.0,False,True,False,,stewart-resnick,Califo
 Gwendolyn Sontheim Meyer,5349000000.0,0,False,True,False,,gwendolyn-sontheim-meyer,California,Rancho Santa Fe,,United States
 Marc Stad,5307391000.0,0,False,True,False,,marc-stad,California,San Francisco,,United States
 David Filo,5211500000.0,0,False,True,False,,david-filo,California,Palo Alto,,United States
-John A. Sobrato & family,5196807000.0,0,False,True,False,,john-a-sobrato,California,Atherton,,United States
+John A. Sobrato & family,5206959000.0,0,False,True,False,,john-a-sobrato,California,Atherton,,United States
 Brian Armstrong,5082161000.0,133000000.0,False,True,False,,brian-armstrong,California,San Francisco,,United States
 Baiju Bhatt,5035391000.0,0,False,True,False,,baiju-bhatt,California,Palo Alto,,United States
 Dagmar Dolby & family,4983056000.0,90000000.0,False,True,False,,dagmar-dolby,California,San Francisco,,United States
@@ -119,9 +119,9 @@ Travis Kalanick,3562000000.0,43300000.0,True,False,False,pre_snapshot,travis-kal
 John Fisher,3553154000.0,29250000.0,False,True,False,,john-fisher,California,San Francisco,,United States
 Frank Slootman,3530917000.0,10243300.0,False,True,False,,frank-slootman,California,Pleasanton,,United States
 Anthony Wood,3518565000.0,0,False,True,False,,anthony-wood,California,Palo Alto,,United States
-James Packer,3421220000.0,0,False,True,False,,james-packer,California,Los Angeles,,Australia
+James Packer,3405430000.0,0,False,True,False,,james-packer,California,Los Angeles,,Australia
+Richard Peery,3401880000.0,0,False,True,False,,richard-peery,California,Palo Alto,,United States
 Parker Conrad,3400000000.0,0,False,True,False,,parker-conrad,California,San Francisco,,United States
-Richard Peery,3397794000.0,0,False,True,False,,richard-peery,California,Palo Alto,,United States
 Rodney Sacks & family,3366577000.0,0,False,True,False,,rodney-sacks,California,Laguna Beach,,United States
 Sean Parker,3355476000.0,55000000.0,False,True,False,,sean-parker,California,Los Angeles,,United States
 William Hockey,3332000000.0,0,False,True,False,,william-hockey,California,San Francisco,,United States
@@ -132,7 +132,7 @@ John Pritzker,3204514000.0,0,False,True,False,,john-pritzker,California,San Fran
 Daniel Pritzker,3187423000.0,0,False,True,False,,daniel-pritzker,California,Marin County,,United States
 William Chisholm,3179200000.0,15563106.0,False,True,False,,william-chisholm,California,Atherton,,United States
 Tim Cook,3098101000.0,10000000.0,False,True,False,,tim-cook,California,Cupertino,,United States
-George Argyros & family,3085454000.0,42000000.0,False,True,False,,george-argyros,California,Newport Beach,,United States
+George Argyros & family,3090554000.0,42000000.0,False,True,False,,george-argyros,California,Newport Beach,,United States
 Jerry Yang,3077273000.0,0,False,True,False,,jerry-yang,California,Los Altos Hills,,United States
 Sam Altman,3072922000.0,27000000.0,False,True,False,,sam-altman,California,San Francisco,,United States
 Eduardo Vivas,3064719000.0,0,False,True,False,,eduardo-vivas,California,Palo Alto,,United States
@@ -164,7 +164,7 @@ Evan Spiegel,2225526000.0,120000000.0,False,True,False,,evan-spiegel,California,
 Bennett Rosenthal,2192350000.0,8683316.0,False,True,False,,bennett-rosenthal,California,Los Angeles,,United States
 Nicholas Pritzker,2166937000.0,0,False,True,False,,nicholas-pritzker,California,Nicasio,,United States
 Richard Saghian,2149000000.0,141000000.0,False,True,False,,richard-saghian,California,Los Angeles,,United States
-Walter Wang,2122525000.0,34000000.0,False,True,False,,walter-wang-1,California,Los Angeles,,United States
+Walter Wang,2122190999.9999998,34000000.0,False,True,False,,walter-wang-1,California,Los Angeles,,United States
 Steven Tisch,2118920000.0,15713764.0,False,True,False,,steven-tisch,California,Beverly Hills,,United States
 Andy Konwinski,2100000000.0,0,False,True,False,,andy-konwinski,California,Berkeley,,United States
 Aravind Srinivas,2100000000.0,0,False,True,False,,aravind-srinivas,California,San Francisco,,India
@@ -243,8 +243,8 @@ Joe Kiani,1252384000.0,28090701.0,False,True,False,,joe-kiani,California,Irvine,
 Apoorva Mehta,1245375000.0,0,False,True,False,,apoorva-mehta,California,San Francisco ,,Canada
 KR Sridhar,1240326000.0,0,False,True,False,,kr-sridhar,California,San Jose,,United States
 Jean-Marc Chapus,1206500000.0,43371212.0,False,True,False,,jean-marc-chapus,California,Pacific Palisades,,United States
-Tianqiao Chen,1188390000.0,0,False,True,False,,tianqiao-chen,California,Atherton,,China
-Arnold Schwarzenegger,1170367000.0,10887000.0,False,True,False,,arnold-schwarzenegger,California,Los Angeles,,United States
+Tianqiao Chen,1184202000.0,0,False,True,False,,tianqiao-chen,California,Atherton,,China
+Arnold Schwarzenegger,1165522000.0,10887000.0,False,True,False,,arnold-schwarzenegger,California,Los Angeles,,United States
 Theresia Gouw,1147683000.0,13122419.0,False,True,False,,theresia-gouw,California,Palo Alto,,United States
 Krishna Rao,1104311000.0,0,False,True,False,,krishna-rao,California,San Francisco,,United States
 Shay Banon,1098651000.0,0,False,True,False,,shay-banon,California,Palo Alto,,Israel
@@ -253,6 +253,7 @@ Stanley Tang,1030741000.0,0,False,True,False,,stanley-tang,California,San Franci
 Rihanna,1028109999.9999999,0,False,True,False,,rihanna,California,Los Angeles,,Barbados
 Sanjay Mehrotra,1026347000.0,0,False,True,False,,sanjay-mehrotra,California,Los Altos Hills,,United States
 Andrew Feldman,1024744999.9999999,0,False,True,False,,andrew-feldman,California,Portola Valley,,United States
+Michael Cagney,1010308000.0,10961462.0,False,True,False,,michael-cagney,California,San Francisco,,United States
 Dylan Field,1006977000.0,0,False,True,False,,dylan-field,California,San Francisco,,United States
 Dr. Dre,1000000000.0,0,False,True,False,,dr-dre,California,Los Angeles,,United States
 Trae Stephens,1000000000.0,6317072.0,False,True,False,,trae-stephens,California,San Francisco,,United States
