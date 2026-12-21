@@ -12,13 +12,13 @@ Christopher Olah,37193296000.0,0,False,True,False,,christopher-olah,California,S
 Jared Kaplan,37110915000.0,0,False,True,False,,jared-kaplan,California,Pacifica,,United States
 Jack Clark,37098689000.0,0,False,True,False,,jack-clark,California,San Francisco,,United States
 Dario Amodei,36845310000.0,0,False,True,False,,dario-amodei,California,San Francisco,,United States
-Henry Samueli,36579601000.0,20150000.0,False,True,False,,henry-samueli,California,Newport Beach,,United States
+Henry Samueli,36519583000.0,20150000.0,False,True,False,,henry-samueli,California,Newport Beach,,United States
 Robert Pera,29624850000.0,21550000.0,False,True,False,,robert-pera,California,San Jose,,United States
 John Tu,28138754000.0,7250000.0,False,True,False,,john-tu,California,Rolling Hills,,United States
 David Sun,28118276000.0,0,False,True,False,,david-sun,California,Irvine,,United States
 Greg Brockman,25486000000.0,0,False,True,False,,greg-brockman,California,San Francisco,,United States
 Brett Adcock,23372935000.0,0,False,True,False,,brett-adcock,California,Palo Alto,,United States
-Henry Nicholas III,22960532000.0,19777777.0,False,True,False,,henry-nicholas-iii,California,Newport Coast,,United States
+Henry Nicholas III,22935894000.0,19777777.0,False,True,False,,henry-nicholas-iii,California,Newport Coast,,United States
 John Doerr,20491881000.0,0,False,True,False,,john-doerr,California,Woodside,,United States
 Donald Bren,19797499000.0,0,False,True,False,,donald-bren,California,Newport Beach,,United States
 Jan Koum,18803562000.0,400000000.0,True,True,False,unconfirmed,jan-koum,California,Atherton,,United States
@@ -82,7 +82,7 @@ Baiju Bhatt,5245854000.0,0,False,True,False,,baiju-bhatt,California,Palo Alto,,U
 David Filo,5211500000.0,0,False,True,False,,david-filo,California,Palo Alto,,United States
 Andrew Karam,5182390000.0,0,False,True,False,,andrew-karam,California,Menlo Park,,United States
 Brian Armstrong,5177907000.0,133000000.0,False,True,False,,brian-armstrong,California,San Francisco,,United States
-Rocco Basilico,5114254000.0,0,False,True,False,,rocco-basilico-1,California,Los Angeles,,Italy
+Rocco Basilico,5111927000.0,0,False,True,False,,rocco-basilico-1,California,Los Angeles,,Italy
 John A. Sobrato & family,5072400000.0,0,False,True,False,,john-a-sobrato,California,Atherton,,United States
 Scott Cook,4987846000.0,15830193.0,False,True,False,,scott-cook,California,Woodside,,United States
 Anthony Pritzker,4962895000.0,195000000.0,False,True,False,,anthony-pritzker,California,Los Angeles,,United States
@@ -165,8 +165,8 @@ Irving Grousbeck & family,2229000000.0,6490000.0,False,True,False,,irving-grousb
 Thomas Mueller,2200172000.0,0,False,True,False,,thomas-mueller,California,Los Angeles,,United States
 Nicholas Pritzker,2173527000.0,0,False,True,False,,nicholas-pritzker,California,Nicasio,,United States
 Richard Saghian,2149000000.0,141000000.0,False,True,False,,richard-saghian,California,Los Angeles,,United States
+Walter Wang,2121400999.9999998,34000000.0,False,True,False,,walter-wang-1,California,Los Angeles,,United States
 Steven Tisch,2115882000.0,15713764.0,False,True,False,,steven-tisch,California,Beverly Hills,,United States
-Walter Wang,2114860000.0000002,34000000.0,False,True,False,,walter-wang-1,California,Los Angeles,,United States
 Bennett Rosenthal,2104498000.0,8683316.0,False,True,False,,bennett-rosenthal,California,Los Angeles,,United States
 Andy Konwinski,2100000000.0,0,False,True,False,,andy-konwinski,California,Berkeley,,United States
 Aravind Srinivas,2100000000.0,0,False,True,False,,aravind-srinivas,California,San Francisco,,India
